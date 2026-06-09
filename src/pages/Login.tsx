@@ -69,8 +69,8 @@ const Login: React.FC = () => {
           addNotification('success', 'Welcome Admin!', 'You have successfully logged in as administrator.');
           navigate('/admin');
         } else {
-          addNotification('success', 'Welcome back!', 'You have successfully logged in.');
-          navigate('/dashboard');
+        addNotification('success', 'Welcome back!', 'You have successfully logged in.');
+        navigate('/dashboard');
         }
       } else {
         // Get the error from the API response
